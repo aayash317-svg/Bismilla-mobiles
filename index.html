@@ -1,24 +1,24 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bismillah Mobiles — Acharapakkam, Tamil Nadu</title>
-  <meta name="description" content="Bismillah Mobiles is your friendly neighbourhood mobile shop on Bazzar Street, Acharapakkam. Mobile phones, accessories, SIM cards, and recharge services for Airtel, Jio, BSNL, and Vi.">
-  <meta name="theme-color" content="#F7F4EA">
+  <title>Bismilah Mobiles — Mobile Service Centre, Displays, Accessories &amp; Recharge | Acharapakkam</title>
+  <meta name="description" content="Bismilah Mobiles on Bazaar Street, Acharapakkam. Expert mobile display &amp; glass replacement, normal &amp; UV tempered glass, all-brand hardware &amp; software service, mobile batteries, earbuds, neckbands, button mobiles, and instant Airtel, Jio, BSNL &amp; Vi recharges.">
+  <meta name="theme-color" content="#131211">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Bismillah Mobiles — Acharapakkam">
-  <meta property="og:description" content="Stay close to what matters. Friendly neighbourhood mobile phones, accessories, SIM cards, and recharge services in Acharapakkam.">
+  <meta property="og:title" content="Bismilah Mobiles — Acharapakkam Service &amp; Store">
+  <meta property="og:description" content="Every repair, simplified. Mobile displays, normal &amp; UV glass, hardware &amp; software service, earbuds, neckbands, batteries, button mobiles &amp; all-network recharge in Acharapakkam.">
   <meta property="og:type" content="website">
 
   <!-- Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23123B32'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23C5A66A'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23131211'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23F99483'/%3E%3C/svg%3E">
 
-  <!-- Typography: Playfair Display (Headings) + DM Sans (Body, Buttons, Nav) -->
+  <!-- Fonts: Plus Jakarta Sans + Playfair Display -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Playfair+Display:ital,wght@0,500..700;1,500..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Material Symbols Outlined -->
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL@20..24,400,0..1&display=swap" rel="stylesheet">
@@ -28,411 +28,606 @@
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
 
-  <!-- Simple Navigation Bar -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Bismillah Mobiles home">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-name">Bismillah Mobiles</span>
+  <!-- 1. Sticky Navbar (Dark) -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand" aria-label="Bismilah Mobiles home">
+        <span class="brand-wordmark">BISMILAH MOBILES</span>
+        <span class="brand-badge">Acharapakkam</span>
       </a>
 
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#services" class="nav-link">Services</a>
-        <a href="#networks" class="nav-link">Networks</a>
-        <a href="#visit" class="nav-link nav-link--accent">Visit</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#services" class="nav-link">Repairs</a>
+        <a href="#services" class="nav-link">Recharge</a>
+        <a href="#showcase" class="nav-link">Accessories</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-coral btn-sm nav-cta">Book Repair</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true" id="mobile-menu-icon">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#services" class="mobile-nav-link">Repairs &amp; Service Centre</a>
+        <a href="#why-us" class="mobile-nav-link">All-Network Recharge</a>
+        <a href="#showcase" class="mobile-nav-link">Accessories &amp; Button Mobiles</a>
+        <a href="#contact" class="mobile-nav-link">Contact &amp; Visit Us</a>
+        <a href="#contact" class="btn btn-coral mobile-drawer-cta">Book Repair</a>
+      </div>
     </div>
   </header>
 
-  <main id="main-content" class="mobile-shell">
-    <!-- Hero Section -->
-    <section class="hero" aria-labelledby="hero-title">
+  <main id="main-content">
+    <!-- 2. Hero Section (Dark #131211) -->
+    <section id="home" class="section-dark hero">
+      <!-- Subtle Dark Grid & Glowing Peach-Coral Silk Waves -->
+      <div class="hero-bg-effects" aria-hidden="true">
+        <div class="dark-grid-overlay"></div>
+        <div class="ambient-glow ambient-glow-1"></div>
+        <div class="ambient-glow ambient-glow-2"></div>
+        <svg class="silk-waves" viewBox="0 0 1440 700" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="silkGrad1" x1="0%" y1="50%" x2="100%" y2="50%">
+              <stop offset="0%" stop-color="#F99483" stop-opacity="0" />
+              <stop offset="45%" stop-color="#F99483" stop-opacity="0.34" />
+              <stop offset="75%" stop-color="#FBB0A2" stop-opacity="0.48" />
+              <stop offset="100%" stop-color="#F99483" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="silkGrad2" x1="0%" y1="50%" x2="100%" y2="50%">
+              <stop offset="0%" stop-color="#F99483" stop-opacity="0" />
+              <stop offset="55%" stop-color="#F99483" stop-opacity="0.22" />
+              <stop offset="100%" stop-color="#F99483" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <path d="M-80 460 C 260 540, 560 320, 920 390 C 1180 440, 1320 260, 1520 290" fill="none" stroke="url(#silkGrad1)" stroke-width="3" />
+          <path d="M-60 495 C 320 580, 600 355, 960 420 C 1220 468, 1360 310, 1540 340" fill="none" stroke="url(#silkGrad2)" stroke-width="1.8" />
+          <path d="M180 540 C 480 460, 740 530, 1080 360 C 1260 270, 1380 220, 1520 210" fill="none" stroke="url(#silkGrad2)" stroke-width="1.5" />
+        </svg>
+      </div>
+
       <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="eyebrow">
-            <span class="eyebrow-rule" aria-hidden="true"></span>
-            <span class="eyebrow-text">Acharapakkam, Tamil Nadu</span>
-          </div>
+        <!-- Left Column -->
+        <div class="hero-copy fade-up">
+          <span class="eyebrow-coral">EXPERT MOBILE CARE &amp; STORE</span>
 
-          <h1 id="hero-title" class="hero-title">
-            Stay close to what matters.
-          </h1>
+          <h1 class="hero-heading">Every repair, simplified.</h1>
 
-          <p class="hero-subtitle">
-            Welcome to Bismillah Mobiles, your friendly neighbourhood mobile shop on Bazzar Street. Drop by for everyday mobile phones, dependable accessories, SIM cards, and quick recharges with clear, personal help.
+          <p class="hero-desc">
+            Your complete mobile service centre and accessories store in Acharapakkam—covering display &amp; glass replacement, normal &amp; UV tempered glass, camera, battery &amp; hardware fixes, button mobiles, earbuds, neckbands, and instant Airtel, Jio, BSNL &amp; Vi recharges.
           </p>
 
-          <div class="hero-actions">
-            <a href="#visit" class="btn btn-primary">
-              <span class="material-symbols-outlined icon" aria-hidden="true">storefront</span>
-              <span>Visit Our Shop</span>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-coral">
+              <span>Book a Repair</span>
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
             </a>
-
-            <a href="#services" class="btn btn-secondary">
-              <span class="material-symbols-outlined icon" aria-hidden="true">apps</span>
-              <span>Explore Services</span>
-            </a>
+            <a href="#services" class="btn btn-dark-glass">View Services</a>
           </div>
+
+          <ul class="hero-trust-row" aria-label="Shop highlights">
+            <li><span class="coral-star" aria-hidden="true">★</span> All-Brand Service Centre</li>
+            <li><span class="dot-sep" aria-hidden="true">·</span> Normal &amp; UV Glass</li>
+            <li><span class="dot-sep" aria-hidden="true">·</span> Instant Recharge</li>
+          </ul>
         </div>
 
-        <!-- Hero Visual: Refined Floating Phone + Subtle Boat-on-Water Accent -->
-        <div class="hero-visual">
-          <div class="visual-frame">
-            <div class="visual-canvas">
-              <svg
-                viewBox="0 0 380 280"
-                class="hero-svg"
-                role="img"
-                aria-label="Floating smartphone illustration above a calm water horizon with a small sailboat accent"
-              >
-                <defs>
-                  <linearGradient id="skyWash" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#F7F4EA" />
-                    <stop offset="100%" stop-color="#F1EEE3" />
-                  </linearGradient>
-                  <linearGradient id="waterWash" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#DFECE8" stop-opacity="0.7" />
-                    <stop offset="100%" stop-color="#426B61" stop-opacity="0.16" />
-                  </linearGradient>
-                </defs>
+        <!-- Right Column: Centered Phone Mockup + 3 Floating Glassmorphic Cards -->
+        <div class="hero-stage fade-up">
+          <!-- Floating Card 1: Display & Glass -->
+          <div class="glass-float-card float-card-1">
+            <div class="float-card-top">
+              <span class="float-icon-box">
+                <span class="material-symbols-outlined" aria-hidden="true">touch_app</span>
+              </span>
+              <span class="float-pill">45 Min Fix</span>
+            </div>
+            <h2 class="float-title">Display &amp; Glass</h2>
+            <p class="float-desc">Broken screens, touch glass, normal &amp; UV tempered glass.</p>
+          </div>
 
-                <!-- Calm Ivory Backdrop -->
-                <rect width="380" height="280" fill="url(#skyWash)" />
+          <!-- Centered Interactive Smartphone Mockup -->
+          <div class="phone-mockup" aria-label="Interactive service preview inside phone mockup">
+            <div class="phone-bezel">
+              <div class="phone-screen">
+                <!-- Status Bar -->
+                <div class="phone-status-bar" aria-hidden="true">
+                  <span class="phone-time">9:41</span>
+                  <span class="phone-island"></span>
+                  <span class="phone-status-icons">
+                    <span class="material-symbols-outlined">signal_cellular_alt</span>
+                    <span class="material-symbols-outlined">battery_full</span>
+                  </span>
+                </div>
 
-                <!-- Soft Champagne-Gold Halo & Sun Accent -->
-                <circle cx="190" cy="112" r="78" fill="#DFECE8" fill-opacity="0.52" />
-                <circle cx="190" cy="112" r="62" fill="none" stroke="#C5A66A" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 5" />
-                <circle cx="298" cy="176" r="14" fill="#C5A66A" fill-opacity="0.22" />
-                <circle cx="298" cy="176" r="7" fill="#C5A66A" fill-opacity="0.42" />
+                <!-- App Header -->
+                <div class="phone-app-header">
+                  <div class="phone-shop-name">Bismilah Mobiles</div>
+                  <div class="phone-shop-meta">
+                    <span class="phone-loc-pill">
+                      <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+                      Acharapakkam
+                    </span>
+                    <span class="phone-num-text">8838269366 / 8110892313</span>
+                  </div>
+                </div>
 
-                <!-- Gentle Shadow Beneath Floating Phone -->
-                <ellipse class="phone-shadow" cx="190" cy="196" rx="44" ry="6" fill="#123B32" fill-opacity="0.10" />
+                <!-- Interactive Service Switcher Tabs -->
+                <div class="phone-tabs" role="tablist" aria-label="Preview services">
+                  <button type="button" class="phone-tab is-active" role="tab" aria-selected="true" data-phone-tab="repairs">Repairs</button>
+                  <button type="button" class="phone-tab" role="tab" aria-selected="false" data-phone-tab="recharge">Recharge</button>
+                  <button type="button" class="phone-tab" role="tab" aria-selected="false" data-phone-tab="accessories">Accessories</button>
+                </div>
 
-                <!-- Refined Floating Phone Illustration -->
-                <g class="animate-phone">
-                  <!-- Outer Chassis -->
-                  <rect x="139" y="34" width="102" height="154" rx="18" fill="#123B32" />
-                  <rect x="141" y="36" width="98" height="150" rx="16" fill="none" stroke="#C5A66A" stroke-opacity="0.45" stroke-width="1" />
-                  <!-- Screen -->
-                  <rect x="147" y="42" width="86" height="138" rx="12" fill="#F7F4EA" />
-                  <!-- Speaker Pill -->
-                  <rect x="176" y="48" width="28" height="3.5" rx="1.75" fill="#123B32" fill-opacity="0.25" />
+                <!-- Dynamic Phone Grid -->
+                <div class="phone-grid-label" id="phone-panel-title">Service Centre</div>
+                <div class="phone-mini-grid" id="phone-mini-grid">
+                  <div class="phone-mini-tile">
+                    <span class="material-symbols-outlined" aria-hidden="true">smartphone</span>
+                    <strong>Display &amp; Touch Glass</strong>
+                  </div>
+                  <div class="phone-mini-tile">
+                    <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
+                    <strong>Camera &amp; Lens Repair</strong>
+                  </div>
+                  <div class="phone-mini-tile">
+                    <span class="material-symbols-outlined" aria-hidden="true">battery_charging_full</span>
+                    <strong>Mobile Battery Fix</strong>
+                  </div>
+                  <div class="phone-mini-tile">
+                    <span class="material-symbols-outlined" aria-hidden="true">memory</span>
+                    <strong>Hardware &amp; Software</strong>
+                  </div>
+                </div>
 
-                  <!-- Editorial Card on Phone Screen -->
-                  <rect x="155" y="60" width="70" height="44" rx="8" fill="#DFECE8" />
-                  <circle cx="169" cy="75" r="6.5" fill="#123B32" />
-                  <circle cx="169" cy="75" r="2.2" fill="#C5A66A" />
-                  <rect x="180" y="71" width="36" height="4" rx="2" fill="#123B32" fill-opacity="0.78" />
-                  <rect x="180" y="79" width="24" height="3" rx="1.5" fill="#426B61" fill-opacity="0.7" />
-                  <rect x="162" y="92" width="56" height="4" rx="2" fill="#426B61" fill-opacity="0.3" />
+                <!-- Phone Bottom Nav -->
+                <div class="phone-bottom-nav" aria-hidden="true">
+                  <span class="phone-nav-item"><span class="material-symbols-outlined">home</span>Home</span>
+                  <span class="phone-nav-item is-active"><span class="material-symbols-outlined">grid_view</span>Services</span>
+                  <span class="phone-nav-item"><span class="material-symbols-outlined">bolt</span>Recharge</span>
+                  <span class="phone-nav-item"><span class="material-symbols-outlined">storefront</span>Store</span>
+                </div>
+              </div>
+            </div>
+          </div>
 
-                  <!-- Service Chips on Screen -->
-                  <rect x="155" y="112" width="33" height="22" rx="5" fill="#FFFFFF" stroke="#C7C3B6" stroke-width="0.9" />
-                  <circle cx="165" cy="123" r="3.5" fill="#426B61" fill-opacity="0.65" />
-                  <rect x="172" y="121.5" width="11" height="3" rx="1.5" fill="#123B32" fill-opacity="0.55" />
+          <!-- Floating Card 2: Mobile Recharge -->
+          <div class="glass-float-card float-card-2">
+            <div class="float-card-top">
+              <div class="operator-dots" aria-hidden="true">
+                <span class="op-dot op-airtel">A</span>
+                <span class="op-dot op-jio">Jio</span>
+                <span class="op-dot op-vi">Vi</span>
+                <span class="op-dot op-bsnl">B</span>
+              </div>
+              <span class="float-pill">Airtel, Jio, Vi, BSNL</span>
+            </div>
+            <h2 class="float-title">Mobile Recharge</h2>
+            <p class="float-desc">All operators active — instant top-ups &amp; packs.</p>
+          </div>
 
-                  <rect x="192" y="112" width="33" height="22" rx="5" fill="#FFFFFF" stroke="#C7C3B6" stroke-width="0.9" />
-                  <circle cx="202" cy="123" r="3.5" fill="#C5A66A" fill-opacity="0.85" />
-                  <rect x="209" y="121.5" width="11" height="3" rx="1.5" fill="#123B32" fill-opacity="0.55" />
+          <!-- Floating Card 3: Accessories & Spares -->
+          <div class="glass-float-card float-card-3">
+            <div class="float-card-top">
+              <span class="float-icon-box">
+                <span class="material-symbols-outlined" aria-hidden="true">headphones</span>
+              </span>
+              <span class="float-pill">Original Spares</span>
+            </div>
+            <h2 class="float-title">Accessories &amp; Spares</h2>
+            <p class="float-desc">Earbuds, neckbands, batteries, UV glass &amp; button mobiles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                  <!-- Bottom Action Bar on Screen -->
-                  <rect x="155" y="144" width="70" height="22" rx="11" fill="#123B32" />
-                  <circle cx="168" cy="155" r="3" fill="#C5A66A" />
-                  <rect x="176" y="153" width="36" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.92" />
+    <!-- 3. Services Section (Light #F4EFEA) -->
+    <section id="services" class="section-cream services-section">
+      <div class="cream-wash-tr" aria-hidden="true"></div>
+      <div class="cream-wash-bl" aria-hidden="true"></div>
 
-                  <!-- Subtle Floating Signal Accent beside Phone -->
-                  <g fill="none" stroke-linecap="round">
-                    <path d="M250 76 A18 18 0 0 1 264 90" stroke="#426B61" stroke-width="1.8" stroke-opacity="0.55" />
-                    <path d="M250 66 A28 28 0 0 1 274 90" stroke="#C5A66A" stroke-width="1.6" stroke-opacity="0.65" />
-                  </g>
-                </g>
+      <div class="container">
+        <div class="services-header fade-up">
+          <div>
+            <span class="eyebrow-coral">WHAT WE DO</span>
+            <h2 class="serif-heading">Our Services</h2>
+            <p class="cream-subtitle">Complete mobile repairs, sales, recharge, and accessories in Acharapakkam.</p>
+          </div>
 
-                <!-- Minimal Boat-on-Water Decorative Accent (Bottom Band) -->
-                <g aria-hidden="true">
-                  <!-- Soft distant ridge -->
-                  <path d="M0 218 Q95 210 190 216 T380 213 L380 222 L0 222 Z" fill="#426B61" fill-opacity="0.14" />
-                  <!-- Calm water plane -->
-                  <rect x="0" y="220" width="380" height="60" fill="url(#waterWash)" />
-                  <line x1="0" y1="220" x2="380" y2="220" stroke="#426B61" stroke-opacity="0.22" stroke-width="1" />
+          <a href="tel:8838269366" class="phone-header-pill">
+            <span>Cell: 8838269366 / 8110892313</span>
+            <span class="pill-divider" aria-hidden="true"></span>
+            <span class="pill-cta">Contact Us →</span>
+          </a>
+        </div>
 
-                  <!-- Minimal Boat -->
-                  <g class="animate-boat">
-                    <path d="M84 198 L84 218 L99 218 Z" fill="#123B32" fill-opacity="0.88" />
-                    <path d="M81 203 L81 218 L69 218 Z" fill="#426B61" fill-opacity="0.72" />
-                    <path d="M62 220 L106 220 L99 227 L69 227 Z" fill="#123B32" />
-                    <line x1="66" y1="222.5" x2="102" y2="222.5" stroke="#C5A66A" stroke-width="1.2" />
-                  </g>
+        <div class="services-cards-grid">
+          <!-- Card 01 -->
+          <article class="service-card fade-up">
+            <span class="card-num">01</span>
 
-                  <!-- Gentle Water Ripples -->
-                  <g class="animate-water" fill="none" stroke-linecap="round">
-                    <path d="M36 238 Q78 234 120 238 T204 238 T288 238" stroke="#426B61" stroke-opacity="0.34" stroke-width="1.3" />
-                    <path d="M112 252 Q160 248 208 252 T304 252 T352 252" stroke="#123B32" stroke-opacity="0.2" stroke-width="1.2" />
-                    <path d="M56 264 Q102 261 148 264 T240 264" stroke="#C5A66A" stroke-opacity="0.4" stroke-width="1.1" />
-                  </g>
-                </g>
+            <div class="service-illus" aria-hidden="true">
+              <svg viewBox="0 0 140 84" class="illus-svg">
+                <rect x="20" y="12" width="32" height="58" rx="6" fill="#FFFFFF" stroke="#1E1C1A" stroke-width="2" />
+                <rect x="25" y="18" width="22" height="40" rx="2" fill="#FDE8E4" stroke="#1E1C1A" stroke-width="1.3" />
+                <path d="M27 24 L36 34 L30 42 L43 52" fill="none" stroke="#1E1C1A" stroke-width="1.5" stroke-linecap="round" />
+                <circle cx="36" cy="63" r="2" fill="#1E1C1A" />
+
+                <path d="M58 41 H72 M67 36 L72 41 L67 46" fill="none" stroke="#1E1C1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+                <rect x="78" y="12" width="32" height="58" rx="6" fill="#FFFFFF" stroke="#1E1C1A" stroke-width="2" />
+                <rect x="83" y="18" width="22" height="40" rx="2" fill="#F99483" fill-opacity="0.35" stroke="#1E1C1A" stroke-width="1.3" />
+                <path d="M94 25 L96 30 L101 32 L96 34 L94 39 L92 34 L87 32 L92 30 Z" fill="#F99483" stroke="#1E1C1A" stroke-width="1" />
+                <circle cx="94" cy="63" r="2" fill="#1E1C1A" />
+                <path d="M104 44 L120 28" stroke="#1E1C1A" stroke-width="2.4" stroke-linecap="round" />
+                <circle cx="102" cy="46" r="3" fill="#F99483" stroke="#1E1C1A" stroke-width="1.3" />
               </svg>
             </div>
 
-            <div class="visual-caption">
-              <span class="caption-street">No. 96, Bazzar Street</span>
-              <span class="caption-pin">Acharapakkam – 603 301</span>
+            <h3 class="service-card-title">Display &amp; Glass</h3>
+            <p class="service-card-desc">
+              Expert mobile display replacement, touch glass, and LCD/OLED fixes—plus normal tempered glass and UV tempered glass protection fitted in store.
+            </p>
+
+            <div class="service-tags">
+              <span class="tag-pill">Mobile Displays</span>
+              <span class="tag-pill">Normal &amp; UV Glass</span>
             </div>
-          </div>
+
+            <a href="#contact" class="service-card-link" data-inquiry="Display / Glass Repair">Book Repair →</a>
+          </article>
+
+          <!-- Card 02 -->
+          <article class="service-card fade-up">
+            <span class="card-num">02</span>
+
+            <div class="service-illus" aria-hidden="true">
+              <svg viewBox="0 0 140 84" class="illus-svg">
+                <circle cx="52" cy="42" r="21" fill="#FDE8E4" stroke="#1E1C1A" stroke-width="2" />
+                <circle cx="52" cy="42" r="13" fill="#FFFFFF" stroke="#1E1C1A" stroke-width="1.5" />
+                <circle cx="52" cy="42" r="5" fill="#F99483" stroke="#1E1C1A" stroke-width="1.4" />
+                <path d="M52 21 L58 31 M70 31 L59 37 M70 53 L59 47 M52 63 L46 53 M34 53 L45 47 M34 31 L45 37" stroke="#1E1C1A" stroke-width="1.3" />
+
+                <rect x="82" y="18" width="24" height="44" rx="4" fill="#F99483" fill-opacity="0.7" stroke="#1E1C1A" stroke-width="2" />
+                <rect x="89" y="13" width="10" height="5" rx="1.5" fill="#FFFFFF" stroke="#1E1C1A" stroke-width="1.5" />
+                <path d="M96 31 L90 41 H95 L92 50 L100 39 H95 Z" fill="#FFFFFF" stroke="#1E1C1A" stroke-width="1.2" stroke-linejoin="round" />
+
+                <path d="M100 66 L116 46" stroke="#1E1C1A" stroke-width="2.5" stroke-linecap="round" />
+                <circle cx="98" cy="68" r="3" fill="#F99483" stroke="#1E1C1A" stroke-width="1.3" />
+              </svg>
+            </div>
+
+            <h3 class="service-card-title">Mobile Service Centre</h3>
+            <p class="service-card-desc">
+              Complete mobile hardware &amp; software service for all brands—fixing camera modules, scratched lenses, charging ports, speakers, and replacing mobile batteries.
+            </p>
+
+            <div class="service-tags">
+              <span class="tag-pill">Hardware &amp; Software</span>
+              <span class="tag-pill">Mobile Batteries</span>
+            </div>
+
+            <a href="#contact" class="service-card-link" data-inquiry="Mobile Service Centre">Book Repair →</a>
+          </article>
+
+          <!-- Card 03 -->
+          <article class="service-card fade-up">
+            <span class="card-num">03</span>
+
+            <div class="service-illus" aria-hidden="true">
+              <svg viewBox="0 0 140 84" class="illus-svg">
+                <rect x="30" y="14" width="32" height="56" rx="6" fill="#FFFFFF" stroke="#1E1C1A" stroke-width="2" />
+                <rect x="35" y="20" width="22" height="38" rx="2" fill="#FDE8E4" stroke="#1E1C1A" stroke-width="1.3" />
+                <rect x="39" y="42" width="4" height="10" rx="1" fill="#F99483" stroke="#1E1C1A" stroke-width="1" />
+                <rect x="45" y="36" width="4" height="16" rx="1" fill="#F99483" stroke="#1E1C1A" stroke-width="1" />
+                <rect x="51" y="28" width="4" height="24" rx="1" fill="#F99483" stroke="#1E1C1A" stroke-width="1" />
+
+                <rect x="74" y="22" width="34" height="38" rx="6" fill="#F99483" fill-opacity="0.72" stroke="#1E1C1A" stroke-width="2" />
+                <path d="M84 22 C84 13, 98 13, 98 22" fill="none" stroke="#1E1C1A" stroke-width="2" />
+                <rect x="81" y="36" width="18" height="14" rx="3" fill="#FFFFFF" stroke="#1E1C1A" stroke-width="1.5" />
+                <path d="M86 36 V31 M94 36 V31" stroke="#1E1C1A" stroke-width="1.6" stroke-linecap="round" />
+                <path d="M90 50 V62 C90 67, 102 67, 102 60 V48" fill="none" stroke="#1E1C1A" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+
+            <h3 class="service-card-title">Recharge, Accessories &amp; Mobiles</h3>
+            <p class="service-card-desc">
+              Instant Airtel, Jio, BSNL &amp; Vodafone (Vi) recharges, plus earbuds, neckbands, earphones, batteries, chargers, cases, and dependable button mobiles.
+            </p>
+
+            <div class="service-tags">
+              <span class="tag-pill">All Recharges</span>
+              <span class="tag-pill">Earbuds &amp; Neckbands</span>
+              <span class="tag-pill">Button Mobiles</span>
+            </div>
+
+            <a href="#showcase" class="service-card-link">Browse Store →</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Services Section -->
-    <section id="services" class="section-band section-services reveal-section" aria-labelledby="services-title">
-      <div class="container stack-xl">
-        <div class="section-header">
-          <span class="section-kicker">Services</span>
-          <h2 id="services-title" class="section-title">Everyday mobile &amp; telecom essentials</h2>
-          <p class="section-lead">
-            Straightforward in-person help for everything you need to stay connected.
+    <!-- 4. Why Choose Us Orbit Section (Dark #131211) -->
+    <section id="why-us" class="section-dark orbit-section">
+      <div class="dark-grid-overlay" aria-hidden="true"></div>
+      <div class="orbit-glow-orb" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="orbit-header fade-up">
+          <span class="eyebrow-coral">WHY CHOOSE US</span>
+          <h2 class="dark-heading">Everything your mobile needs, under one roof.</h2>
+          <p class="dark-subtitle">
+            From urgent screen replacements and all-brand service centre repairs to everyday accessories, button phones, and instant recharges.
           </p>
         </div>
 
-        <div class="services-grid">
-          <article class="service-card">
-            <header class="service-card-header">
-              <div class="icon-badge" aria-hidden="true">
-                <span class="material-symbols-outlined">smartphone</span>
-              </div>
-              <h3 class="service-title">Mobile Phones</h3>
-            </header>
-            <p class="service-desc">
-              Handsets for everyday calling, messaging, and daily use, with honest guidance in store.
-            </p>
-          </article>
+        <div class="orbit-stage fade-up">
+          <!-- Concentric Orbit Rings -->
+          <div class="orbit-rings" aria-hidden="true">
+            <span class="ring ring-1"></span>
+            <span class="ring ring-2"></span>
+            <span class="ring ring-3"></span>
+          </div>
 
-          <article class="service-card">
-            <header class="service-card-header">
-              <div class="icon-badge" aria-hidden="true">
-                <span class="material-symbols-outlined">headphones</span>
-              </div>
-              <h3 class="service-title">Accessories</h3>
-            </header>
-            <p class="service-desc">
-              Chargers, cables, earphones, protective cases, and everyday mobile care essentials.
-            </p>
-          </article>
+          <!-- Center Coral-Accented Badge -->
+          <div class="orbit-core">
+            <span class="orbit-core-eyebrow">Service &amp; Store</span>
+            <strong class="orbit-core-title">Bismilah Mobiles</strong>
+            <span class="orbit-core-loc">Bazaar St · Acharapakkam</span>
+          </div>
 
-          <article class="service-card">
-            <header class="service-card-header">
-              <div class="icon-badge" aria-hidden="true">
-                <span class="material-symbols-outlined">sim_card</span>
+          <!-- 4 Surrounding Glassmorphic Feature Nodes -->
+          <div class="orbit-nodes-grid">
+            <article class="orbit-node node-tl">
+              <div class="node-icon">
+                <span class="material-symbols-outlined" aria-hidden="true">speed</span>
               </div>
-              <h3 class="service-title">SIM Cards</h3>
-            </header>
-            <p class="service-desc">
-              New SIM connections, SIM replacement support, and help getting your number active.
-            </p>
-          </article>
+              <h3>Fast Diagnostics</h3>
+              <p>Quick checks for broken displays, touch issues, charging ports, and software troubles.</p>
+            </article>
 
-          <article class="service-card">
-            <header class="service-card-header">
-              <div class="icon-badge" aria-hidden="true">
-                <span class="material-symbols-outlined">bolt</span>
+            <article class="orbit-node node-tr">
+              <div class="node-icon">
+                <span class="material-symbols-outlined" aria-hidden="true">verified</span>
               </div>
-              <h3 class="service-title">Recharge Services</h3>
-            </header>
-            <p class="service-desc">
-              Quick in-person recharges, talktime top-ups, and data packs across supported networks.
-            </p>
-          </article>
+              <h3>Original Spares &amp; Batteries</h3>
+              <p>Quality mobile displays, mobile batteries, normal tempered glass, and UV glass.</p>
+            </article>
+
+            <article class="orbit-node node-bl">
+              <div class="node-icon">
+                <span class="material-symbols-outlined" aria-hidden="true">build</span>
+              </div>
+              <h3>All Brand Service Centre</h3>
+              <p>Hardware &amp; software repair for smartphones plus reliable everyday button mobiles.</p>
+            </article>
+
+            <article class="orbit-node node-br">
+              <div class="node-icon">
+                <span class="material-symbols-outlined" aria-hidden="true">bolt</span>
+              </div>
+              <h3>Instant All-Network Recharge</h3>
+              <p>Airtel, Jio, BSNL &amp; Vodafone (Vi) recharges plus earbuds, neckbands &amp; earphones.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Network Strip & Neighbourhood Note -->
-    <section id="networks" class="section-open reveal-section" aria-labelledby="networks-title">
-      <div class="container stack-xl">
-        <div class="about-grid">
-          <div class="about-heading">
-            <span class="section-kicker">Your Local Shop</span>
-            <h2 id="networks-title" class="section-title">
-              Warm, face-to-face help in Acharapakkam
-            </h2>
-          </div>
-
-          <div class="about-body">
-            <p class="body-lg">
-              Owned and run by <strong>Sadham Ussain</strong> on Bazzar Street, Bismillah Mobiles is a neighbourhood shop built on direct, friendly service—whether you need a new SIM, a quick recharge, or help picking an everyday phone.
-            </p>
-          </div>
+    <!-- 5. Split Showcase Section (Light #F4EFEA) -->
+    <section id="showcase" class="section-cream showcase-section">
+      <div class="container">
+        <div class="showcase-header fade-up">
+          <span class="eyebrow-coral">IN STORE &amp; CATALOGUE</span>
+          <h2 class="serif-heading">Spot our shop &amp; explore what's in stock</h2>
         </div>
 
-        <!-- Clean Network Strip -->
-        <div class="network-banner">
-          <div class="network-banner-copy">
-            <span class="banner-kicker">Supported Networks</span>
-            <p class="banner-text">SIM cards and recharge support across major Indian telecom networks.</p>
-          </div>
-
-          <ul class="network-list" aria-label="Supported telecom networks">
-            <li class="network-pill">Airtel</li>
-            <li class="network-pill">Jio</li>
-            <li class="network-pill">BSNL</li>
-            <li class="network-pill">Vi</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Visit Section -->
-    <section id="visit" class="section-band section-visit reveal-section" aria-labelledby="visit-title">
-      <div class="container visit-grid">
-        <div class="visit-intro">
-          <span class="section-kicker">Visit Us</span>
-          <h2 id="visit-title" class="section-title">Find us on Bazzar Street</h2>
-          <p class="section-lead">
-            Stop by the shop in Acharapakkam for friendly in-person help, or open directions on Google Maps.
-          </p>
-        </div>
-
-        <div class="visit-card-wrap">
-          <article class="contact-card">
-            <figure class="shop-photo-card">
-              <div class="shop-photo-frame">
-                <img
-                  src="images/shop-front.jpg"
-                  alt="Bismillah Mobiles storefront on Bazzar Street, Acharapakkam"
-                  width="864"
-                  height="1152"
-                  loading="lazy"
-                  decoding="async"
-                  class="shop-photo-img"
-                >
+        <div class="split-grid">
+          <!-- Left Panel: Real Shop Photo + White Bottom Overlay Card -->
+          <div class="photo-panel fade-up">
+            <img
+              src="images/shop-front.jpg"
+              alt="Bismilah Mobiles storefront on Bazaar Street, Acharapakkam"
+              width="864"
+              height="1152"
+              loading="lazy"
+              decoding="async"
+              class="photo-panel-img"
+            >
+            <div class="photo-overlay-card">
+              <div class="overlay-badge-row">
+                <span class="overlay-tag">BISMILAH MOBILES</span>
+                <span class="overlay-dot" aria-hidden="true"></span>
+                <span class="overlay-sub">Sales &amp; Service</span>
               </div>
-              <figcaption class="shop-photo-caption">
-                <span class="shop-photo-label">Storefront · Bazzar Street, Acharapakkam</span>
-              </figcaption>
-            </figure>
-
-            <div class="contact-meta-grid">
-              <div class="meta-block">
-                <span class="meta-label">Owner</span>
-                <p class="meta-value-lg">Sadham Ussain</p>
-              </div>
-
-              <div class="meta-block">
-                <span class="meta-label">Shop Address</span>
-                <address class="shop-address">
-                  No. 96, Bazzar Street,<br>
-                  Acharapakkam – 603 301
-                </address>
-                <button
-                  type="button"
-                  class="copy-address-btn"
-                  id="copy-address-btn"
-                  data-copy="No. 96, Bazzar Street, Acharapakkam - 603 301"
-                >
-                  <span class="material-symbols-outlined icon-sm" aria-hidden="true">content_copy</span>
-                  <span id="copy-address-label">Copy address</span>
-                </button>
-              </div>
-            </div>
-
-            <!-- Editable Phone Numbers (kept unguessed until verified) -->
-            <div class="phone-editor-block">
-              <div class="phone-editor-header">
-                <span class="meta-label">Phone Numbers (Editable until verified)</span>
-                <span id="phone-status-badge" class="status-badge">Pending verification</span>
-              </div>
-
-              <p class="phone-helper-text" id="phone-helper-text">
-                Phone numbers are left blank so nothing is guessed. Enter and verify your shop number(s) below to activate tap-to-call links.
-              </p>
-
-              <!-- Editable Inputs View -->
-              <div id="phone-inputs-view" class="phone-inputs-grid">
-                <div class="input-group">
-                  <label for="phone-primary" class="input-label">Primary Phone Number</label>
-                  <input
-                    id="phone-primary"
-                    type="tel"
-                    inputmode="tel"
-                    autocomplete="tel"
-                    placeholder="Enter primary number"
-                    aria-describedby="phone-helper-text"
-                    class="phone-input"
-                  >
-                </div>
-
-                <div class="input-group">
-                  <label for="phone-secondary" class="input-label">Secondary Phone Number (Optional)</label>
-                  <input
-                    id="phone-secondary"
-                    type="tel"
-                    inputmode="tel"
-                    autocomplete="tel"
-                    placeholder="Enter secondary number"
-                    aria-describedby="phone-helper-text"
-                    class="phone-input"
-                  >
-                </div>
-              </div>
-
-              <!-- Verified Call Links View (shown only once user verifies numbers) -->
-              <div id="phone-links-view" class="phone-cards-grid" hidden>
-                <a id="call-link-1" href="#phone-primary" class="phone-link-card" hidden>
-                  <span class="phone-link-icon" aria-hidden="true">
-                    <span class="material-symbols-outlined">call</span>
-                  </span>
-                  <span class="phone-link-meta">
-                    <span class="phone-tag">Primary</span>
-                    <span class="phone-number" id="call-label-1"></span>
-                  </span>
-                </a>
-
-                <a id="call-link-2" href="#phone-secondary" class="phone-link-card" hidden>
-                  <span class="phone-link-icon" aria-hidden="true">
-                    <span class="material-symbols-outlined">call</span>
-                  </span>
-                  <span class="phone-link-meta">
-                    <span class="phone-tag">Secondary</span>
-                    <span class="phone-number" id="call-label-2"></span>
-                  </span>
-                </a>
-              </div>
-
-              <p id="phone-validation-msg" class="validation-msg" role="status" aria-live="polite" hidden></p>
-            </div>
-
-            <footer class="contact-actions">
-              <button type="button" id="toggle-verify-btn" class="btn btn-primary">
-                <span class="material-symbols-outlined icon" aria-hidden="true" id="toggle-verify-icon">check_circle</span>
-                <span id="toggle-verify-label">Verify &amp; Enable Call Links</span>
-              </button>
-
+              <h3 class="overlay-title">Walk in for instant help on Bazaar Street</h3>
+              <p class="overlay-address">No. 96, Bazaar Street, Acharapakkam – 603 301</p>
               <a
-                href="https://www.google.com/maps/search/?api=1&query=No.+96,+Bazzar+Street,+Acharapakkam,+Tamil+Nadu+603301"
+                href="https://www.google.com/maps/search/?api=1&query=No.+96,+Bazaar+Street,+Acharapakkam,+Tamil+Nadu+603301"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn btn-secondary"
+                class="overlay-link"
               >
-                <span class="material-symbols-outlined icon" aria-hidden="true">directions</span>
-                <span>Get Directions</span>
+                Get Directions →
               </a>
-            </footer>
-          </article>
+            </div>
+          </div>
+
+          <!-- Right Panel: Interactive Mobile UI Preview with Service Search Bar -->
+          <div class="ui-panel fade-up">
+            <div class="ui-panel-intro">
+              <span class="ui-kicker">Interactive Store Finder</span>
+              <h3>Find repairs, accessories &amp; recharges</h3>
+              <p>Search what you need—UV glass, earbuds, neckbands, batteries, button mobiles, or recharge.</p>
+            </div>
+
+            <div class="ui-device-frame">
+              <div class="ui-search-wrap">
+                <span class="material-symbols-outlined search-icon" aria-hidden="true">search</span>
+                <input
+                  type="search"
+                  id="service-search-input"
+                  class="ui-search-input"
+                  placeholder="Try 'UV glass', 'earbuds', 'Jio', 'battery'..."
+                  aria-label="Search Bismilah Mobiles services and accessories"
+                >
+              </div>
+
+              <div class="ui-filter-pills" role="group" aria-label="Filter items by category">
+                <button type="button" class="ui-filter-pill is-active" data-filter="all">All</button>
+                <button type="button" class="ui-filter-pill" data-filter="repairs">Repairs</button>
+                <button type="button" class="ui-filter-pill" data-filter="accessories">Accessories</button>
+                <button type="button" class="ui-filter-pill" data-filter="recharge">Recharge</button>
+                <button type="button" class="ui-filter-pill" data-filter="mobiles">Mobiles</button>
+              </div>
+
+              <ul class="ui-results-list" id="ui-results-list" aria-live="polite"></ul>
+              <p class="ui-empty-msg" id="ui-empty-msg" hidden>
+                No matching item found—call us at 8838269366 / 8110892313 to check in-store availability.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
-  </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="brand-dot brand-dot--sm" aria-hidden="true"></span>
-        <span class="footer-name">Bismillah Mobiles</span>
+    <!-- 6. Contact & Footer (Dark #131211) -->
+    <footer id="contact" class="section-dark contact-footer">
+      <div class="dark-grid-overlay" aria-hidden="true"></div>
+      <div class="ambient-glow ambient-glow-footer" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="contact-grid fade-up">
+          <div class="contact-info">
+            <span class="eyebrow-coral">VISIT OR CALL</span>
+            <h2 class="dark-heading">Ready to fix, recharge, or gear up your mobile?</h2>
+            <p class="dark-subtitle">
+              Visit Bismilah Mobiles in Acharapakkam or reach out directly by phone or WhatsApp for quick assistance.
+            </p>
+
+            <div class="contact-details-list">
+              <div class="detail-item">
+                <span class="detail-icon">
+                  <span class="material-symbols-outlined" aria-hidden="true">person</span>
+                </span>
+                <div>
+                  <span class="detail-label">Proprietor</span>
+                  <p class="detail-value">Sadham Ussain</p>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <span class="detail-icon">
+                  <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+                </span>
+                <div>
+                  <span class="detail-label">Shop Address</span>
+                  <address class="detail-value not-italic">
+                    No. 96, Bazaar Street, Acharapakkam – 603 301
+                  </address>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <span class="detail-icon">
+                  <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+                </span>
+                <div>
+                  <span class="detail-label">Store Hours</span>
+                  <p class="detail-value">Open Monday – Sunday · 9:30 AM – 9:30 PM (Walk-in Service)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-glass-card">
+            <span class="card-kicker">Direct Contact &amp; Quick Inquiry</span>
+            <h3>Call or message Bismilah Mobiles</h3>
+
+            <div class="call-buttons-grid">
+              <a href="tel:8838269366" class="call-tile">
+                <span class="call-tile-icon">
+                  <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                </span>
+                <span>
+                  <span class="call-tile-tag">Primary Phone</span>
+                  <strong class="call-tile-num">8838269366</strong>
+                </span>
+              </a>
+
+              <a href="tel:8110892313" class="call-tile">
+                <span class="call-tile-icon">
+                  <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                </span>
+                <span>
+                  <span class="call-tile-tag">Secondary Phone</span>
+                  <strong class="call-tile-num">8110892313</strong>
+                </span>
+              </a>
+            </div>
+
+            <div class="inquiry-topic-wrap">
+              <span class="detail-label">Select inquiry topic for WhatsApp</span>
+              <div class="inquiry-topics" id="inquiry-topics">
+                <button type="button" class="topic-chip is-active" data-topic="Display / Glass Repair">Display / Glass</button>
+                <button type="button" class="topic-chip" data-topic="Mobile Service Centre">Mobile Repair</button>
+                <button type="button" class="topic-chip" data-topic="Mobile Recharge (Airtel / Jio / BSNL / Vi)">Recharge</button>
+                <button type="button" class="topic-chip" data-topic="Earbuds, Neckbands & Accessories">Earbuds / Accessories</button>
+                <button type="button" class="topic-chip" data-topic="Button Mobiles / Batteries">Button Mobiles / Battery</button>
+              </div>
+            </div>
+
+            <div class="contact-cta-row">
+              <a
+                id="whatsapp-cta"
+                href="https://wa.me/918838269366?text=Hello%20Bismilah%20Mobiles%2C%20I%20would%20like%20to%20enquire%20about%20Display%20%2F%20Glass%20Repair."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-coral"
+              >
+                <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                <span>WhatsApp Quick Inquiry</span>
+              </a>
+
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=No.+96,+Bazaar+Street,+Acharapakkam,+Tamil+Nadu+603301"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-dark-glass"
+              >
+                <span class="material-symbols-outlined" aria-hidden="true">directions</span>
+                <span>Get Directions</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-brand">
+            <span class="brand-wordmark">BISMILAH MOBILES</span>
+            <span class="brand-badge">Acharapakkam</span>
+          </div>
+          <p class="footer-copy">
+            No. 96, Bazaar Street, Acharapakkam – 603 301 · Cell: 8838269366 / 8110892313
+          </p>
+        </div>
       </div>
-
-      <p class="footer-address">No. 96, Bazzar Street, Acharapakkam – 603 301</p>
-    </div>
-  </footer>
+    </footer>
+  </main>
 
   <script src="js/main.js"></script>
 </body>
