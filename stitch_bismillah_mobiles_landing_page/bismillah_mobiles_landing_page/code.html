@@ -1,0 +1,640 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bismillah Mobiles — Acharapakkam</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C5A66A',
+        'forest-green': '#123B32',
+        'muted-teal': '#426B61',
+        'warm-ivory': '#F7F4EA',
+        'champagne-gold': '#C5A66A',
+        'ink': '#202720',
+        'light-primary': '#123B32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E4D42',
+        'light-on-primary-container': '#D8EAE4',
+        'light-secondary': '#426B61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DFECE8',
+        'light-on-secondary-container': '#24473F',
+        'light-tertiary': '#352300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#503801',
+        'light-on-tertiary-container': '#C5A66A',
+        'light-background': '#F7F4EA',
+        'light-on-background': '#202720',
+        'light-surface': '#F7F4EA',
+        'light-surface-dim': '#DCD9CE',
+        'light-surface-bright': '#F7F4EA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1EEE3',
+        'light-surface-container': '#ECE8DC',
+        'light-surface-container-high': '#E5E1D4',
+        'light-surface-container-highest': '#DFDBCE',
+        'light-on-surface': '#202720',
+        'light-surface-variant': '#DDE4DE',
+        'light-on-surface-variant': '#434C45',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C7C3B6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'dark-primary': '#A5D0B9',
+        'dark-on-primary': '#0E3727',
+        'dark-primary-container': '#1B4332',
+        'dark-on-primary-container': '#86AF99',
+        'dark-secondary': '#94D2C8',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#055049',
+        'dark-on-secondary-container': '#83C1B7',
+        'dark-tertiary': '#E7C17F',
+        'dark-on-tertiary': '#412D00',
+        'dark-tertiary-container': '#503801',
+        'dark-on-tertiary-container': '#C5A263',
+        'dark-background': '#131410',
+        'dark-on-background': '#E4E2DD',
+        'dark-surface': '#131410',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#393936',
+        'dark-surface-container-lowest': '#0E0F0B',
+        'dark-surface-container-low': '#1B1C19',
+        'dark-surface-container': '#1F201C',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353531',
+        'dark-on-surface': '#E4E2DD',
+        'dark-surface-variant': '#414844',
+        'dark-on-surface-variant': '#C1C8C2',
+        'dark-outline': '#8B938D',
+        'dark-outline-variant': '#414844',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"DM Serif Display"', 'sans-serif'],
+        'headline': ['"DM Serif Display"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '420ms',
+        'ambient-drift': '7000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'ambient-drift': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'ambient-drift': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes boatFloat {
+      0%, 100% {
+        transform: translateY(0px) rotate(-0.8deg);
+      }
+      50% {
+        transform: translateY(-4px) rotate(0.8deg);
+      }
+    }
+
+    @keyframes waterDrift {
+      0%, 100% {
+        transform: translateX(0px);
+      }
+      50% {
+        transform: translateX(8px);
+      }
+    }
+
+    .animate-boat {
+      animation: boatFloat 7s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .animate-water {
+      animation: waterDrift 8s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .reveal-section {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 420ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-section.is-pending {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto !important;
+      }
+      .animate-boat,
+      .animate-water {
+        animation: none !important;
+      }
+      .reveal-section,
+      .reveal-section.is-pending {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-gutter-md focus:py-gutter-sm focus:rounded-full focus:bg-light-primary focus:text-light-on-primary font-label text-label-md">
+    Skip to content
+  </a>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="#top" class="inline-flex items-center gap-gutter-sm rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary">
+        <span class="w-2.5 h-2.5 rounded-full bg-champagne-gold shrink-0" aria-hidden="true"></span>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Bismillah Mobiles</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="flex items-center gap-gutter-md md:gap-gutter-lg">
+        <a href="#services" class="py-gutter-xs font-label text-label-md text-light-on-surface hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary rounded-sm transition-colors duration-state-change ease-state-change">
+          Services
+        </a>
+        <a href="#about" class="py-gutter-xs font-label text-label-md text-light-on-surface hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary rounded-sm transition-colors duration-state-change ease-state-change">
+          About
+        </a>
+        <a href="#visit" class="py-gutter-xs font-label text-label-md text-light-primary hover:text-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary rounded-sm transition-colors duration-state-change ease-state-change">
+          Visit Us
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl pt-section-sm pb-section-sm md:pt-section-lg md:pb-section-lg">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="h-px w-8 bg-champagne-gold" aria-hidden="true"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">
+              Acharapakkam, Tamil Nadu
+            </span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance">
+            Your neighbourhood mobile &amp; telecom shop on Bazzar Street.
+          </h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            Bismillah Mobiles serves Acharapakkam with everyday mobile phones, dependable accessories, new SIM connections, and quick recharges—with clear, friendly help in person.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a id="hero-call-cta" href="#visit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md min-h-[48px] rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-[0.99] transition-colors transition-transform duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Call the Shop</span>
+            </a>
+
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=No.+96,+Bazzar+Street,+Acharapakkam,+Tamil+Nadu+603301" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md min-h-[48px] rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-[0.99] transition-colors transition-transform duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Get Directions</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Subtle decorative boat-on-water vignette -->
+        <div class="lg:col-span-5">
+          <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="rounded-lg bg-light-surface border border-light-outline-variant overflow-hidden">
+              <svg viewBox="0 0 360 190" class="w-full h-auto block" role="img" aria-label="Minimalist illustration of a calm boat drifting gently on water">
+                <rect width="360" height="190" fill="#F7F4EA"></rect>
+                <!-- Distant sun / horizon accent -->
+                <circle cx="272" cy="58" r="18" fill="#C5A66A" fill-opacity="0.28"></circle>
+                <circle cx="272" cy="58" r="10" fill="#C5A66A" fill-opacity="0.45"></circle>
+                <!-- Quiet distant shore -->
+                <path d="M0 118 Q90 108 180 116 T360 112 L360 124 L0 124 Z" fill="#426B61" fill-opacity="0.16"></path>
+                <!-- Water surface -->
+                <rect x="0" y="122" width="360" height="68" fill="#426B61" fill-opacity="0.10"></rect>
+                <!-- Subtle animated boat -->
+                <g class="animate-boat" style="transform-box: fill-box; transform-origin: center;">
+                  <!-- Sail -->
+                  <path d="M174 62 L174 110 L206 110 Z" fill="#123B32" fill-opacity="0.88"></path>
+                  <path d="M170 72 L170 110 L146 110 Z" fill="#426B61" fill-opacity="0.75"></path>
+                  <!-- Hull -->
+                  <path d="M134 114 L218 114 L204 127 L146 127 Z" fill="#123B32"></path>
+                  <line x1="142" y1="118" x2="210" y2="118" stroke="#C5A66A" stroke-width="1.5"></line>
+                </g>
+                <!-- Gentle water ripples -->
+                <g class="animate-water" style="transform-box: fill-box; transform-origin: center;">
+                  <path d="M56 138 Q92 133 128 138 T200 138 T272 138" fill="none" stroke="#426B61" stroke-opacity="0.42" stroke-width="1.5" stroke-linecap="round"></path>
+                  <path d="M96 154 Q138 149 180 154 T264 154 T320 154" fill="none" stroke="#123B32" stroke-opacity="0.25" stroke-width="1.5" stroke-linecap="round"></path>
+                  <path d="M40 168 Q84 164 128 168 T216 168" fill="none" stroke="#C5A66A" stroke-opacity="0.45" stroke-width="1.25" stroke-linecap="round"></path>
+                </g>
+              </svg>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">
+                No. 96, Bazzar Street
+              </span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">
+                Acharapakkam – 603 301
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="reveal-section bg-light-surface-container-low border-y border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl py-section-sm md:py-section-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">
+            What We Offer
+          </span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance">
+            Practical mobile &amp; telecom essentials
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Everything you need to stay connected, handled in store without unnecessary complexity.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Service 1: Mobile Phones -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant hover:-translate-y-0.5 hover:border-champagne-gold transition-transform transition-colors duration-state-change ease-state-change">
+            <header class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">smartphone</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                Mobile Phones
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Handsets for everyday calling, messaging, and daily use, with honest in-shop help choosing what suits you.
+            </p>
+          </article>
+
+          <!-- Service 2: Accessories -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant hover:-translate-y-0.5 hover:border-champagne-gold transition-transform transition-colors duration-state-change ease-state-change">
+            <header class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">headphones</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                Accessories
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Chargers, charging cables, earphones, protective cases, and screen essentials for day-to-day care.
+            </p>
+          </article>
+
+          <!-- Service 3: SIM Cards -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant hover:-translate-y-0.5 hover:border-champagne-gold transition-transform transition-colors duration-state-change ease-state-change">
+            <header class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">sim_card</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                SIM Cards
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              New SIM connections, SIM replacement support, and help getting your number active on major networks.
+            </p>
+          </article>
+
+          <!-- Service 4: Recharge Services -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant hover:-translate-y-0.5 hover:border-champagne-gold transition-transform transition-colors duration-state-change ease-state-change">
+            <header class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bolt</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                Recharge Services
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Quick in-person recharges, talktime top-ups, and data packs across supported telecom networks.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Compact Network Strip -->
+    <section id="about" class="reveal-section max-w-6xl mx-auto px-page-margin md:px-gutter-xl py-section-sm md:py-section-lg flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">
+            About the Shop
+          </span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance">
+            Personal service in the heart of Acharapakkam
+          </h2>
+        </div>
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Run by Sadham Ussain on Bazzar Street, Bismillah Mobiles is a local neighbourhood shop built on direct, face-to-face help. Whether you need a new SIM, a quick recharge, or a dependable everyday handset, you can stop by and speak with someone who knows the community.
+          </p>
+        </div>
+      </div>
+
+      <!-- Compact Network Strip -->
+      <div class="rounded-xl bg-light-primary text-light-on-primary p-gutter-lg md:p-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-champagne-gold uppercase tracking-wider">
+            Networks Featured on Visiting Card
+          </span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">
+            SIM cards and recharge support for major Indian networks.
+          </p>
+        </div>
+
+        <ul class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm md:gap-gutter-md shrink-0" aria-label="Supported telecom networks">
+          <li class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container border border-champagne-gold/40 text-center font-title text-title-md text-light-on-primary">
+            Airtel
+          </li>
+          <li class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container border border-champagne-gold/40 text-center font-title text-title-md text-light-on-primary">
+            Jio
+          </li>
+          <li class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container border border-champagne-gold/40 text-center font-title text-title-md text-light-on-primary">
+            BSNL
+          </li>
+          <li class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container border border-champagne-gold/40 text-center font-title text-title-md text-light-on-primary">
+            Vi
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Visit Us / Contact Section -->
+    <section id="visit" class="reveal-section bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl py-section-sm md:py-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">
+              Visit Us
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance">
+              Find us on Bazzar Street
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Drop in at the shop in Acharapakkam, or confirm the phone numbers below before publishing to enable direct tap-to-call links.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-gutter-lg p-gutter-lg md:p-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg pb-gutter-lg border-b border-light-outline-variant">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">
+                    Proprietor
+                  </span>
+                  <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                    Sadham Ussain
+                  </p>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">
+                    Shop Address
+                  </span>
+                  <address class="not-italic font-body text-body-md text-light-on-surface">
+                    No. 96, Bazzar Street,<br>
+                    Acharapakkam – 603 301
+                  </address>
+                </div>
+              </div>
+
+              <!-- Editable Phone Numbers -->
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">
+                    Phone Numbers (Editable — confirm before publishing)
+                  </span>
+                  <span id="verify-status-badge" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">
+                    Pending confirmation
+                  </span>
+                </div>
+
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  The print on the visiting card is hard to read. Review or edit these numbers below, then confirm to activate <code class="font-body text-label-md text-light-primary">tel:</code> call links.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="phone-primary" class="font-label text-label-sm text-light-on-surface-variant">
+                      Primary Number
+                    </label>
+                    <input id="phone-primary" type="tel" value="883 826 9365" aria-describedby="phone-note" class="w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface font-title text-title-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <a id="call-link-1" href="#phone-primary" hidden class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary underline underline-offset-4 hover:text-light-secondary">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+                      <span>Call <span id="call-label-1" class="tabular-nums">883 826 9365</span></span>
+                    </a>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="phone-secondary" class="font-label text-label-sm text-light-on-surface-variant">
+                      Secondary Number
+                    </label>
+                    <input id="phone-secondary" type="tel" value="811 098 8925" aria-describedby="phone-note" class="w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-light-on-surface font-title text-title-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <a id="call-link-2" href="#phone-secondary" hidden class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary underline underline-offset-4 hover:text-light-secondary">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+                      <span>Call <span id="call-label-2" class="tabular-nums">811 098 8925</span></span>
+                    </a>
+                  </div>
+                </div>
+
+                <p id="phone-note" class="sr-only">
+                  Numbers read from visiting card and must be confirmed before publishing.
+                </p>
+              </div>
+
+              <footer class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <button id="confirm-phones-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md min-h-[48px] rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-[0.99] transition-colors transition-transform duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check_circle</span>
+                  <span id="confirm-btn-label" data-design-text-token="label-lg" class="font-label text-label-lg">Confirm Numbers &amp; Enable Call Links</span>
+                </button>
+
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=No.+96,+Bazzar+Street,+Acharapakkam,+Tamil+Nadu+603301" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md min-h-[48px] rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-[0.99] transition-colors transition-transform duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Get Directions</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-surface border-t border-light-outline-variant">
+    <div class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl py-gutter-xl flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-2 h-2 rounded-full bg-champagne-gold shrink-0" aria-hidden="true"></span>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Bismillah Mobiles</span>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+        No. 96, Bazzar Street, Acharapakkam – 603 301
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Gentle section fade-up reveals (never hides hero or delays contact actions)
+      if (!reducedMotion && 'IntersectionObserver' in window) {
+        var revealNodes = document.querySelectorAll('.reveal-section');
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.remove('is-pending');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealNodes.forEach(function (node) {
+          var rect = node.getBoundingClientRect();
+          if (rect.top > window.innerHeight * 0.9) {
+            node.classList.add('is-pending');
+            observer.observe(node);
+          }
+        });
+      }
+
+      // Editable phone numbers & tel: activation once confirmed
+      var phone1 = document.getElementById('phone-primary');
+      var phone2 = document.getElementById('phone-secondary');
+      var confirmBtn = document.getElementById('confirm-phones-btn');
+      var confirmBtnLabel = document.getElementById('confirm-btn-label');
+      var statusBadge = document.getElementById('verify-status-badge');
+      var callLink1 = document.getElementById('call-link-1');
+      var callLink2 = document.getElementById('call-link-2');
+      var callLabel1 = document.getElementById('call-label-1');
+      var callLabel2 = document.getElementById('call-label-2');
+      var heroCallCta = document.getElementById('hero-call-cta');
+      var isConfirmed = false;
+
+      function cleanTel(raw) {
+        var digits = (raw || '').replace(/[^\d+]/g, '');
+        return digits ? 'tel:' + digits : '#visit';
+      }
+
+      function syncPhoneLinks() {
+        var val1 = (phone1.value || '').trim();
+        var val2 = (phone2.value || '').trim();
+
+        callLabel1.textContent = val1;
+        callLabel2.textContent = val2;
+
+        if (isConfirmed) {
+          var tel1 = cleanTel(val1);
+          var tel2 = cleanTel(val2);
+          callLink1.href = tel1;
+          callLink2.href = tel2;
+          callLink1.hidden = !val1;
+          callLink2.hidden = !val2;
+          heroCallCta.href = val1 ? tel1 : (val2 ? tel2 : '#visit');
+        } else {
+          callLink1.hidden = true;
+          callLink2.hidden = true;
+          heroCallCta.href = '#visit';
+        }
+      }
+
+      confirmBtn.addEventListener('click', function () {
+        isConfirmed = !isConfirmed;
+        if (isConfirmed) {
+          statusBadge.textContent = 'Confirmed — call links active';
+          statusBadge.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm';
+          confirmBtnLabel.textContent = 'Numbers Confirmed (Edit)';
+        } else {
+          statusBadge.textContent = 'Pending confirmation';
+          statusBadge.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm';
+          confirmBtnLabel.textContent = 'Confirm Numbers & Enable Call Links';
+        }
+        syncPhoneLinks();
+      });
+
+      phone1.addEventListener('input', syncPhoneLinks);
+      phone2.addEventListener('input', syncPhoneLinks);
+    })();
+  </script>
+
+
+</body></html>

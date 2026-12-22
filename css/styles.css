@@ -1,0 +1,1031 @@
+/* ==========================================================================
+   Bismillah Mobiles — Mobile-Dedicated Green Editorial Design System
+   Headings: Playfair Display | Body, Nav & Buttons: DM Sans
+   ========================================================================== */
+
+:root {
+  /* Editorial Green & Warm Ivory Palette */
+  --bg-backdrop: #EDE9DC;
+  --bg-surface: #F7F4EA;
+  --bg-surface-low: #F1EEE3;
+  --bg-surface-container: #ECE8DC;
+  --bg-surface-lowest: #FFFFFF;
+
+  --color-primary: #123B32;
+  --color-primary-container: #1E4D42;
+  --color-on-primary: #FFFFFF;
+  --color-on-primary-container: #D8EAE4;
+
+  --color-secondary: #426B61;
+  --color-secondary-container: #DFECE8;
+  --color-on-secondary-container: #24473F;
+
+  --color-accent: #C5A66A;
+  --color-ink: #202720;
+  --color-ink-muted: #434C45;
+  --color-outline: #717973;
+  --color-outline-variant: #C7C3B6;
+  --color-error: #9B2C2C;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+
+  /* Mobile Spacing Rhythm */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 14px;
+  --space-lg: 20px;
+  --space-xl: 28px;
+  --section-pad: 40px;
+  --page-margin: 18px;
+  --mobile-max: 440px;
+
+  /* Motion */
+  --ease-state: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-state: 180ms;
+  --dur-enter: 440ms;
+}
+
+/* Base Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--bg-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: rgba(18, 59, 50, 0.08);
+}
+
+/* On larger screens, keep the page cleanly framed as a mobile experience */
+@media (min-width: 520px) {
+  body {
+    background-color: var(--bg-backdrop);
+  }
+}
+
+::selection {
+  background-color: var(--color-secondary-container);
+  color: var(--color-on-secondary-container);
+}
+
+h1, h2, h3, p, ul, address {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* Material Symbols alignment */
+.material-symbols-outlined {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1em;
+  height: 1em;
+  font-size: 20px;
+  line-height: 1;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.icon-sm {
+  font-size: 16px;
+}
+
+/* Accessibility Skip Link */
+.skip-link {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link:focus {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  width: auto;
+  height: auto;
+  margin: 0;
+  clip: auto;
+  padding: 10px 16px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Mobile Container Shell */
+.container {
+  width: 100%;
+  max-width: var(--mobile-max);
+  margin-inline: auto;
+  padding-inline: var(--page-margin);
+}
+
+.mobile-shell {
+  width: 100%;
+  max-width: var(--mobile-max);
+  margin-inline: auto;
+  background-color: var(--bg-surface);
+}
+
+@media (min-width: 520px) {
+  .mobile-shell {
+    border-inline: 1px solid var(--color-outline-variant);
+    box-shadow: 0 12px 40px rgba(18, 59, 50, 0.06);
+  }
+}
+
+.stack-xl {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+/* Visible Keyboard Focus States */
+:is(a, button, input):focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Mobile Navigation Bar (single compact row, 44px+ tap targets)
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  width: 100%;
+  max-width: var(--mobile-max);
+  margin-inline: auto;
+  background-color: rgba(247, 244, 234, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+@media (min-width: 520px) {
+  .site-header {
+    border-inline: 1px solid var(--color-outline-variant);
+  }
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 56px;
+  padding-block: 8px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  min-height: 44px;
+  border-radius: var(--radius-sm);
+}
+
+.brand-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.brand-dot--sm {
+  width: 8px;
+  height: 8px;
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-ink);
+  border-radius: var(--radius-sm);
+  transition: color var(--dur-state) var(--ease-state);
+}
+
+.nav-link:hover,
+.nav-link:active {
+  color: var(--color-primary);
+}
+
+.nav-link--accent {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+/* ==========================================================================
+   Thumb-Friendly Buttons (Full-width mobile primary actions)
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 50px;
+  padding: 13px 20px;
+  border-radius: var(--radius-full);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition:
+    background-color var(--dur-state) var(--ease-state),
+    border-color var(--dur-state) var(--ease-state),
+    color var(--dur-state) var(--ease-state),
+    transform var(--dur-state) var(--ease-state),
+    box-shadow var(--dur-state) var(--ease-state);
+}
+
+.btn:active {
+  transform: scale(0.985);
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-container);
+  box-shadow: 0 6px 16px rgba(18, 59, 50, 0.14);
+}
+
+.btn-secondary {
+  background-color: var(--bg-surface-lowest);
+  color: var(--color-primary);
+  border-color: var(--color-outline-variant);
+}
+
+.btn-secondary:hover {
+  background-color: var(--bg-surface-low);
+  border-color: var(--color-primary);
+}
+
+/* ==========================================================================
+   Hero Section (Mobile-First Stack)
+   ========================================================================== */
+.hero {
+  padding-top: 28px;
+  padding-bottom: var(--section-pad);
+}
+
+.hero-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.eyebrow-rule {
+  width: 24px;
+  height: 1px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.eyebrow-text {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--color-secondary);
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--color-primary);
+  text-wrap: balance;
+}
+
+.hero-subtitle {
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--color-ink-muted);
+  text-wrap: pretty;
+}
+
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 4px;
+}
+
+/* Hero Visual Card */
+.visual-frame {
+  border-radius: var(--radius-xl);
+  background-color: var(--bg-surface-low);
+  border: 1px solid var(--color-outline-variant);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.visual-canvas {
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--color-outline-variant);
+  overflow: hidden;
+}
+
+.hero-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.visual-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-inline: 4px;
+}
+
+.caption-street {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.caption-pin {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--color-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle Hero Animations (Floating Phone + Minimal Boat on Water) */
+@keyframes phoneFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes phoneShadowPulse {
+  0%, 100% {
+    transform: scaleX(1);
+    opacity: 0.1;
+  }
+  50% {
+    transform: scaleX(0.92);
+    opacity: 0.06;
+  }
+}
+
+@keyframes boatBob {
+  0%, 100% {
+    transform: translate(0px, 0px) rotate(-0.9deg);
+  }
+  50% {
+    transform: translate(3px, -3px) rotate(0.9deg);
+  }
+}
+
+@keyframes waterDrift {
+  0%, 100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(7px);
+  }
+}
+
+.animate-phone {
+  animation: phoneFloat 5.5s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.phone-shadow {
+  animation: phoneShadowPulse 5.5s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-boat {
+  animation: boatBob 7.5s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-water {
+  animation: waterDrift 9s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* ==========================================================================
+   Shared Mobile Section Typography
+   ========================================================================== */
+section[id] {
+  scroll-margin-top: 68px;
+}
+
+.section-band {
+  background-color: var(--bg-surface-low);
+  padding-block: var(--section-pad);
+}
+
+.section-services {
+  border-top: 1px solid var(--color-outline-variant);
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+.section-open {
+  padding-block: var(--section-pad);
+}
+
+.section-visit {
+  border-top: 1px solid var(--color-outline-variant);
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.section-kicker {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--color-primary);
+  text-wrap: balance;
+}
+
+.section-lead {
+  font-size: 15px;
+  line-height: 1.58;
+  color: var(--color-ink-muted);
+  text-wrap: pretty;
+}
+
+.body-lg {
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--color-ink-muted);
+  text-wrap: pretty;
+}
+
+/* ==========================================================================
+   Services Section (Single-Column Mobile Stack)
+   ========================================================================== */
+.services-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface-lowest);
+  border: 1px solid var(--color-outline-variant);
+  transition:
+    transform var(--dur-state) var(--ease-state),
+    border-color var(--dur-state) var(--ease-state),
+    box-shadow var(--dur-state) var(--ease-state);
+}
+
+.service-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-accent);
+  box-shadow: 0 6px 16px rgba(18, 59, 50, 0.05);
+}
+
+.service-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-secondary-container);
+  color: var(--color-on-secondary-container);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon-badge .material-symbols-outlined {
+  font-size: 21px;
+}
+
+.service-title {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--color-ink);
+}
+
+.service-desc {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--color-ink-muted);
+  text-wrap: pretty;
+}
+
+/* ==========================================================================
+   Networks & About Strip
+   ========================================================================== */
+.about-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.about-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.network-banner {
+  border-radius: var(--radius-xl);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.network-banner-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.banner-kicker {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.banner-text {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--color-on-primary-container);
+}
+
+.network-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.network-pill {
+  padding: 10px 14px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary-container);
+  border: 1px solid rgba(197, 166, 106, 0.42);
+  text-align: center;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--color-on-primary);
+}
+
+/* ==========================================================================
+   Visit Section & Editable Phone Numbers
+   ========================================================================== */
+.visit-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.visit-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  border-radius: var(--radius-xl);
+  background-color: var(--bg-surface-lowest);
+  border: 1px solid var(--color-outline-variant);
+}
+
+.contact-meta-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+.meta-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.meta-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+}
+
+.meta-value-lg {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--color-primary);
+}
+
+.shop-address {
+  font-style: normal;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--color-ink);
+}
+
+.copy-address-btn {
+  margin-top: 6px;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-surface-low);
+  border: 1px solid var(--color-outline-variant);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--color-primary);
+  cursor: pointer;
+  transition:
+    background-color var(--dur-state) var(--ease-state),
+    border-color var(--dur-state) var(--ease-state);
+}
+
+.copy-address-btn:hover {
+  background-color: var(--bg-surface-container);
+  border-color: var(--color-outline);
+}
+
+.copy-address-btn.is-copied {
+  background-color: var(--color-secondary-container);
+  border-color: var(--color-secondary);
+  color: var(--color-on-secondary-container);
+}
+
+/* Editable Phone Controls */
+.phone-editor-block {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.phone-editor-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-surface-container);
+  color: var(--color-ink-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.status-badge.is-verified {
+  background-color: var(--color-secondary-container);
+  color: var(--color-on-secondary-container);
+}
+
+.phone-helper-text {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--color-ink-muted);
+}
+
+.phone-inputs-grid,
+.phone-cards-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.input-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.phone-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--color-outline-variant);
+  font-size: 16px; /* Prevents iOS zoom on focus */
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink);
+  transition:
+    border-color var(--dur-state) var(--ease-state),
+    background-color var(--dur-state) var(--ease-state);
+}
+
+.phone-input::placeholder {
+  font-weight: 400;
+  color: var(--color-outline);
+}
+
+.phone-input:focus {
+  border-color: var(--color-primary);
+  background-color: var(--bg-surface-lowest);
+}
+
+.phone-link-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--color-outline-variant);
+  transition:
+    background-color var(--dur-state) var(--ease-state),
+    border-color var(--dur-state) var(--ease-state),
+    transform var(--dur-state) var(--ease-state);
+}
+
+.phone-link-card:hover {
+  background-color: var(--bg-surface-low);
+  border-color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
+.phone-link-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-secondary-container);
+  color: var(--color-on-secondary-container);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.phone-link-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.phone-tag {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+}
+
+.phone-number {
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-primary);
+}
+
+.validation-msg {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-error);
+}
+
+.contact-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-outline-variant);
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  width: 100%;
+  max-width: var(--mobile-max);
+  margin-inline: auto;
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--color-outline-variant);
+}
+
+@media (min-width: 520px) {
+  .site-footer {
+    border-inline: 1px solid var(--color-outline-variant);
+  }
+}
+
+.footer-inner {
+  padding-block: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-name {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.footer-address {
+  font-size: 13.5px;
+  color: var(--color-ink-muted);
+}
+
+/* ==========================================================================
+   Gentle Scroll Reveal Animations
+   ========================================================================== */
+.reveal-section {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity var(--dur-enter) var(--ease-enter),
+    transform var(--dur-enter) var(--ease-enter);
+}
+
+.reveal-section.is-pending {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+/* ==========================================================================
+   Reduced Motion Support
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-phone,
+  .phone-shadow,
+  .animate-boat,
+  .animate-water {
+    animation: none;
+  }
+
+  .reveal-section,
+  .reveal-section.is-pending,
+  .btn,
+  .service-card,
+  .phone-link-card {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
