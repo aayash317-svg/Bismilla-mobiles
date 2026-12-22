@@ -136,7 +136,7 @@
     { name: 'Earbuds & Wireless Neckbands', detail: 'True wireless earbuds & sporty neckbands', category: 'accessories', badge: 'Audio' },
     { name: 'Wired Earphones, Chargers & Cables', detail: 'Type-C, Micro-USB, fast adapters', category: 'accessories', badge: 'Spares' },
     { name: 'Airtel, Jio, BSNL & Vodafone (Vi)', detail: 'Instant recharge, data packs & top-ups', category: 'recharge', badge: 'Recharge' },
-    { name: 'Button Mobiles & Everyday Phones', detail: 'Keypad feature phones & daily handsets', category: 'mobiles', badge: 'Mobiles' }
+    { name: 'Every Mobiles', detail: 'Keypad mobiles and other mobiles', category: 'mobiles', badge: 'Mobiles', keywords: 'button' }
   ];
 
   var searchInput = document.getElementById('service-search-input');
@@ -155,7 +155,8 @@
         !query ||
         item.name.toLowerCase().indexOf(query) !== -1 ||
         item.detail.toLowerCase().indexOf(query) !== -1 ||
-        item.badge.toLowerCase().indexOf(query) !== -1;
+        item.badge.toLowerCase().indexOf(query) !== -1 ||
+        (item.keywords && item.keywords.toLowerCase().indexOf(query) !== -1);
       return matchesCat && matchesQuery;
     });
 
